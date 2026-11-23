@@ -32,9 +32,7 @@ I'm a senior at the University of Washington studying Informatics: Data Science 
 - 📊 Found $285K in potential annual savings across 8 ServiceNow apps for West Monroe
 - 📸 Built and launched Embers, a live consumer web app, from PRD to deployment
 
-<!-- Add a screenshot or GIF of Embers as assets/embers-preview.png, then uncomment:
-<p align="center"><img src="assets/embers-preview.png" width="640" alt="Embers: shared disposable camera web app"/></p>
--->
+<p align="center"><img src="assets/embers-preview.png" width="100%" alt="Embers screens: host setup, invite link, guest camera, and shared gallery"/></p>
 
 ---
 
