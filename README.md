@@ -197,7 +197,7 @@ Guests join from a shared link, take film-style shots, and the host releases one
 - Grounded the concept in user research, market research and a literature review, then defined personas and a problem statement.
 - Prototyped two core features: body-part symptom check-in surveys with pain intensity, and timely medication and appointment reminders.
 
-🔗 [Interactive Prototype](https://www.figma.com/proto/3e7mg0pYvZX9yCs60a6xam/HCgiver-2.0?node-id=1-63&t=0xOjTFmlL2HVB0Dh-1) · [Presentation Slides (PDF)](assets/Check_and_Remind_INFO360_Slides.pdf)
+🔗 [Interactive Prototype](https://www.figma.com/proto/3e7mg0pYvZX9yCs60a6xam/HCgiver-2.0?node-id=1-63&t=0xOjTFmlL2HVB0Dh-1) · [Presentation Slides (PDF)](assets/Check_and_Remind_INFO360_Slides.pdf) · [Demo Video](https://drive.google.com/file/d/1zPP_zerPqcrK0CnyMZXTs_zPk4ZLsF6n/view)
 
 ---
 
