@@ -192,10 +192,12 @@ Guests join from a shared link, take film-style shots, and the host releases one
 
 🔗 [Interactive Prototype](https://www.figma.com/proto/iCEO44VJEDPVpVmmn11eYP/WINFO-HACK---NeedsNow?page-id=0%3A1&node-id=36-192&viewport=234%2C522%2C0.08&t=AfxphzHxNQixDIX2-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=36%3A192) · [Hackathon Slide (PDF)](assets/WINFO_Hackathon_25_NeedsNow.pdf)
 
-### 🏥 HCgiver - Healthcare Coordination Prototype
-- Researched and designed a prototype that gives caregivers clearer visibility into scheduling and communication across the care team.
+### 🏥 Check & Remind - Remote Caregiver Support App (INFO 360, Autumn 2024)
+- As UX designer on a 4-person team, designed a health check-in and reminder app that keeps remote caregivers informed about the health of older adults.
+- Grounded the concept in user research, market research and a literature review, then defined personas and a problem statement.
+- Prototyped two core features: body-part symptom check-in surveys with pain intensity, and timely medication and appointment reminders.
 
-🔗 [Interactive Prototype](https://www.figma.com/proto/3e7mg0pYvZX9yCs60a6xam/HCgiver-2.0?node-id=1-63&t=0xOjTFmlL2HVB0Dh-1)
+🔗 [Interactive Prototype](https://www.figma.com/proto/3e7mg0pYvZX9yCs60a6xam/HCgiver-2.0?node-id=1-63&t=0xOjTFmlL2HVB0Dh-1) · [Presentation Slides (PDF)](assets/Check_and_Remind_INFO360_Slides.pdf)
 
 ---
 
