@@ -177,7 +177,7 @@ Guests join from a shared link, take film-style shots, and the host releases one
 
 ## 💻 Technology
 
-### 💻 Learning Technologies Consultant - UW Academic Strategy & Affairs (April 2026 - Present)
+### 💻 Web Tools Consultant - UW Academic Strategy & Affairs (April 2026 - Present)
 - Support software testing and QA with developers across 4 platforms (Canvas, Zoom, Poll Everywhere, Panopto).
 - Research, resolve, and document fixes for user-reported issues from UW faculty, staff, and students.
 
