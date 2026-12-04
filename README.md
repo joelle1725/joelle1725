@@ -190,7 +190,7 @@ Guests join from a shared link, take film-style shots, and the host releases one
 - Defined donor and recipient personas and journeys, prioritizing MVP features by urgency of need.
 - Selected as a finalist for Best Overall among all teams.
 
-🔗 [Interactive Prototype](https://www.figma.com/proto/iCEO44VJEDPVpVmmn11eYP/WINFO-HACK---NeedsNow?page-id=0%3A1&node-id=36-192&viewport=234%2C522%2C0.08&t=AfxphzHxNQixDIX2-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=36%3A192)
+🔗 [Interactive Prototype](https://www.figma.com/proto/iCEO44VJEDPVpVmmn11eYP/WINFO-HACK---NeedsNow?page-id=0%3A1&node-id=36-192&viewport=234%2C522%2C0.08&t=AfxphzHxNQixDIX2-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=36%3A192) · [Hackathon Slide (PDF)](assets/WINFO_Hackathon_25_NeedsNow.pdf)
 
 ### 🏥 HCgiver - Healthcare Coordination Prototype
 - Researched and designed a prototype that gives caregivers clearer visibility into scheduling and communication across the care team.
