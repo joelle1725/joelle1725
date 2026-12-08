@@ -144,7 +144,7 @@ Guests join from a shared link, take film-style shots, and the host releases one
 
 </details>
 
-### 🧠 Business Analyst, ITSM + Portfolio - Informatics Consulting Group (March 2026 - June 2026)
+### 🧠 Business Analyst, ITSM + Portfolio - Informatics Consulting Group (March 2026 - May 2026)
 - Evaluated 8 ServiceNow ITSM applications for West Monroe on cost, effort, and workflow impact, as part of a 12-consultant, 4-team engagement.
 - Identified $285K in potential annual savings and 43.5 hrs/week of reduced manual work, including ~$59K a year from reclaiming unused licenses.
 - Built a prioritized implementation roadmap projecting a ~3-month payback on the recommended tools.
